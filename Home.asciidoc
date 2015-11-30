@@ -1,0 +1,9 @@
+<heml>
+<head>
+<tittle>my first cool cool page</tittle>
+</head>
+<body>
+want to how cool
+will be how cool
+</body>
+</heml>
